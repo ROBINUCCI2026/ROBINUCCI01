@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROBINUCCI Electrical & Lighting</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #000000; /* Black to match logo */
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header img {
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        #about {
+            background-color: white;
+        }
+        #services {
+            background-color: #e9ecef;
+        }
+        #services ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        #services li {
+            background-color: white;
+            margin: 10px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        #contact {
+            background-color: white;
+            text-align: center;
+        }
+        #contact form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        #contact input, #contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        #contact button {
+            background-color: #ffd700; /* Gold/yellow for lightning accent */
+            color: #000000;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        #contact button:hover {
+            background-color: #e6c200;
+        }
+        footer {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            header img {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="ROBINUCCI Electrical & Lighting Logo"> <!-- Replace with your logo file path or URL -->
+        <h1>ROBINUCCI Electrical & Lighting</h1>
+        <p>Your trusted electrical contractor in Arlington Heights, Illinois, providing expert services since 2026.</p>
+    </header>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>ROBINUCCI Electrical & Lighting is a full-service electrical contractor specializing in residential and commercial electrical installations, repairs, and lighting solutions. With a focus on safety, efficiency, and customer satisfaction, our licensed electricians handle everything from wiring upgrades to custom lighting designs. Proudly serving Arlington Heights and surrounding areas in Illinois.</p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li><strong>Electrical Installations:</strong> New wiring, panel upgrades, and EV charger setups for homes and businesses.</li>
+            <li><strong>Repairs & Maintenance:</strong> Troubleshooting, outlet repairs, and emergency services to keep your systems running smoothly.</li>
+            <li><strong>Lighting Solutions:</strong> Indoor/outdoor lighting design, LED retrofits, and smart home integration for energy efficiency.</li>
+            <li><strong>Commercial Services:</strong> Office wiring, security lighting, and compliance inspections for local businesses.</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Ready for a quote or service? Reach us at [your phone number] or [your email]. We're here to power your projects!</p>
+        <form action="https://formspree.io/f/your-form-id" method="POST"> <!-- Replace with your Formspree or other form handler URL -->
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ROBINUCCI Electrical & Lighting. All rights reserved. | Arlington Heights, IL | <a href="privacy.html" style="color: white;">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>
